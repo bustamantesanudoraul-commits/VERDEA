@@ -1,8 +1,5 @@
 # VERDEA
 Aplicación de enciclopedia botánica desarrollada en Java.
-# VERDEA
-
-Aplicación de enciclopedia botánica desarrollada en Java.
 
 ## Funciones principales
 - Enciclopedia de plantas.
